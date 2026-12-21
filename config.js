@@ -19,5 +19,5 @@ window.SHOP_CONFIG = {
    * Xem hướng dẫn chi tiết trong file HUONG_DAN_DUA_LEN_GITHUB.md.
    * Khi để trống "", web vẫn đặt hàng và mở Zalo bình thường.
    */
-  googleSheetsWebAppUrl: ""
+  googleSheetsWebAppUrl: "https://script.google.com/macros/s/AKfycbxtYHcDH3jHbD48yFuPJjRKgvnDM4kGTPRrIvE8kxIu4l9xx_rfotO78TF3eX68E-7-/exec"
 };
