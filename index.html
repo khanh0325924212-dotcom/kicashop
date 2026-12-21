@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kicashop — Nước Sâm Thảo Mộc Nấu Thủ Công</title>
+  <meta name="description" content="Nước sâm bông cúc mía lau, la hán quả hạt chia, rong biển nhãn nhục nấu tươi mỗi sáng. Giao mát lạnh tận nơi Bình Hưng Hòa, Bình Tân, Tân Phú. Freeship 3km từ 5 chai.">
+  <meta property="og:title" content="kicashop — Nước Sâm Thảo Mộc Nấu Thủ Công">
+  <meta property="og:description" content="Nấu tươi mỗi sáng, không đường hóa học. Chỉ 10.000đ/chai, Freeship 3km từ 5 chai.">
+  <meta property="og:image" content="images/hero-nuoc-sam.jpg">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="kicashop trang chủ">
+        <span class="brand-name">kicashop</span>
+        <span class="brand-sub">Thảo mộc nấu tươi</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="#thuc-don">Thực đơn</a>
+        <a href="#bep-nha">Cách nấu</a>
+        <a href="#giao-hang">Giao hàng</a>
+      </nav>
+
+      <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Mở giỏ hàng">
+        <span class="cart-trigger-text">Giỏ hàng</span>
+        <span class="cart-badge" id="headerCartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-location">Bình Hưng Hòa · Bình Tân · Tân Phú</p>
+          <h1>Nước sâm thảo mộc nấu mới mỗi sáng, mát lành tự nhiên.</h1>
+          <p class="hero-lead">
+            Ninh chậm từ bông cúc trắng, mía lau tươi, quả la hán và đường phèn.
+            Không đường hóa học, không hương liệu, giao ướp lạnh tận tay trong ngày.
+          </p>
+          <div class="hero-actions">
+            <a href="#thuc-don" class="btn btn-primary">Chọn món ngay</a>
+            <a href="https://zalo.me/0818616361" target="_blank" rel="noopener" class="btn btn-ghost" id="heroZaloLink">
+              Nhắn Zalo 0818.616.361
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="images/hero-nuoc-sam.jpg"
+            alt="Chai nước sâm thảo mộc kicashop ướp lạnh trên bàn gỗ"
+            width="864"
+            height="1152"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Điểm nổi bật">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <strong>Nấu tươi trong ngày</strong>
+          <span>Nguyên liệu thảo mộc chọn lọc, nấu mẻ nhỏ mỗi sáng để giữ vị thơm thanh.</span>
+        </div>
+        <div class="highlight-item">
+          <strong>Ngọt thanh đường phèn</strong>
+          <span>Vị dịu nhẹ từ la hán quả và đường phèn, dễ uống cho cả người lớn tuổi và trẻ nhỏ.</span>
+        </div>
+        <div class="highlight-item">
+          <strong>Freeship 3km từ 5 chai</strong>
+          <span>Giao mát lạnh khu vực Bình Hưng Hòa, Bình Tân, Tân Phú ngay sau khi xác nhận.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="thuc-don">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Thực đơn hôm nay</h2>
+            <p class="section-sub">Chọn vị yêu thích hoặc gom combo 5 chai để được miễn phí giao hàng 3km.</p>
+          </div>
+          <div class="search-wrap">
+            <label for="searchInput" class="sr-only">Tìm món</label>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Tìm vị nước sâm..."
+              autocomplete="off"
+            >
+          </div>
+        </div>
+
+        <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Danh mục sản phẩm">
+          <!-- Render bằng JS -->
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite">
+          <!-- Render bằng JS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="craft-section" id="bep-nha">
+      <div class="container craft-grid">
+        <figure class="craft-media">
+          <img
+            src="images/bep-nau-thu-cong.jpg"
+            alt="Bếp nấu nước sâm thảo mộc thủ công của kicashop"
+            width="864"
+            height="1152"
+            loading="lazy"
+          >
+        </figure>
+
+        <div class="craft-copy">
+          <h2>Giữ trọn vị mộc từ gian bếp nhà</h2>
+          <p>
+            Mỗi mẻ nước sâm tại kicashop bắt đầu từ sáng sớm: rửa sạch thảo mộc khô,
+            chẻ mía lau tươi, ninh lửa nhỏ để chiết xuất trọn vị ngọt mát rồi lọc mịn và
+            làm lạnh nhanh trước khi đóng chai.
+          </p>
+          <ul class="craft-list">
+            <li>
+              <strong>Không chất bảo quản</strong>
+              <span>Chỉ dùng nguyên liệu tự nhiên, khuyên dùng trong 2–3 ngày khi giữ mát.</span>
+            </li>
+            <li>
+              <strong>Đóng chai sạch, kín nắp</strong>
+              <span>Chai 330ml vừa vặn cho một lần uống, dễ mang theo đi làm hoặc để tủ lạnh.</span>
+            </li>
+            <li>
+              <strong>Tùy chỉnh vị khi đặt combo</strong>
+              <span>Bạn có thể ghi chú số lượng từng vị theo ý thích ngay trong giỏ hàng.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="delivery-section" id="giao-hang">
+      <div class="container delivery-box">
+        <div class="delivery-info">
+          <h2>Giao hàng & Đặt nhanh</h2>
+          <p>
+            Đặt trực tiếp trên web để lưu đơn nhanh và gửi qua Zalo kicashop.
+            Mọi đơn hàng đều được xác nhận trong vài phút trước khi giao.
+          </p>
+          <dl class="delivery-facts">
+            <div>
+              <dt>Khu vực giao nhanh</dt>
+              <dd id="deliveryAreaText">Bình Hưng Hòa, Bình Tân & Tân Phú (TP.HCM)</dd>
+            </div>
+            <div>
+              <dt>Ưu đãi giao hàng</dt>
+              <dd>Freeship bán kính 3km cho đơn từ 5 chai (hoặc 1 combo 5 chai)</dd>
+            </div>
+            <div>
+              <dt>Giờ hoạt động</dt>
+              <dd id="openHoursText">07:00 – 21:00 mỗi ngày</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="delivery-cta">
+          <p class="delivery-cta-label">Cần đặt gấp hoặc mua sỉ cho văn phòng?</p>
+          <a href="tel:0818616361" class="delivery-phone" id="deliveryPhoneLink">0818.616.361</a>
+          <a href="https://zalo.me/0818616361" target="_blank" rel="noopener" class="btn btn-primary" id="deliveryZaloBtn">
+            Nhắn Zalo kicashop
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-name">kicashop</span>
+        <p class="footer-note">Nước sâm thảo mộc nấu thủ công · Bình Tân, TP.HCM</p>
+      </div>
+      <p class="footer-copy">© <span id="currentYear">2026</span> kicashop. Hotline / Zalo: 0818.616.361</p>
+    </div>
+  </footer>
+
+  <!-- Thanh giỏ hàng nổi trên mobile khi có sản phẩm -->
+  <div class="mobile-cart-bar" id="mobileCartBar" hidden>
+    <button type="button" class="mobile-cart-btn" id="mobileCartBtn">
+      <span>Xem giỏ hàng (<strong id="mobileCartCount">0</strong>)</span>
+      <strong id="mobileCartTotal">0đ</strong>
+    </button>
+  </div>
+
+  <!-- Modal xem chi tiết sản phẩm -->
+  <div class="modal-backdrop" id="productModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="icon-close modal-close" id="closeProductModal" aria-label="Đóng chi tiết">×</button>
+      <div class="modal-body" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Ngăn kéo Giỏ hàng & Đặt hàng -->
+  <div class="drawer-backdrop" id="cartDrawer" hidden aria-hidden="true">
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="drawer-head">
+        <h2 id="cartDrawerTitle">Giỏ hàng của bạn</h2>
+        <button type="button" class="icon-close" id="closeCartBtn" aria-label="Đóng giỏ hàng">×</button>
+      </div>
+
+      <div class="freeship-banner" id="freeshipBanner">
+        Chọn từ 5 chai để được miễn phí giao hàng 3km.
+      </div>
+
+      <div class="drawer-scroll">
+        <div id="cartItemsContainer" class="cart-items"></div>
+
+        <form id="checkoutForm" class="checkout-form" hidden>
+          <h3>Thông tin nhận hàng</h3>
+
+          <div class="form-field">
+            <label for="customerName">Họ và tên *</label>
+            <input type="text" id="customerName" name="name" required placeholder="Ví dụ: Chị Lan">
+          </div>
+
+          <div class="form-field">
+            <label for="customerPhone">Số điện thoại / Zalo *</label>
+            <input type="tel" id="customerPhone" name="phone" required placeholder="09xx xxx xxx" inputmode="tel">
+          </div>
+
+          <div class="form-field">
+            <label for="customerAddress">Địa chỉ giao hàng *</label>
+            <input type="text" id="customerAddress" name="address" required placeholder="Số nhà, tên đường, phường (Bình Tân / Tân Phú...)">
+          </div>
+
+          <div class="form-field">
+            <label for="customerNote">Ghi chú thêm (không bắt buộc)</label>
+            <textarea id="customerNote" name="note" rows="2" placeholder="Ví dụ: Giao ướp lạnh lúc 14h, combo lấy 3 bông cúc + 2 la hán"></textarea>
+          </div>
+
+          <div class="order-summary">
+            <div class="summary-row">
+              <span>Tổng số lượng</span>
+              <span id="summaryBottleCount">0 chai</span>
+            </div>
+            <div class="summary-row">
+              <span>Phí giao hàng</span>
+              <span id="summaryShipping">Tính theo khu vực</span>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Tạm tính</span>
+              <strong id="summaryTotalPrice">0đ</strong>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submitOrderBtn">
+            Đặt hàng & Mở Zalo gửi shop
+          </button>
+          <p class="form-hint">
+            Đơn hàng sẽ được lưu tự động và sao chép sẵn nội dung để bạn dán gửi nhanh vào Zalo kicashop.
+          </p>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Modal xác nhận đơn hàng sau khi đặt -->
+  <div class="modal-backdrop" id="successModal" hidden aria-hidden="true">
+    <div class="modal-dialog modal-dialog-sm" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+      <button type="button" class="icon-close modal-close" id="closeSuccessModal" aria-label="Đóng thông báo">×</button>
+      <div class="success-content">
+        <p class="success-code" id="successOrderCode">Mã đơn: KC-0000</p>
+        <h2 id="successTitle">Đã tạo đơn hàng</h2>
+        <p class="success-desc" id="successStatusMsg">
+          Nội dung đơn đã được sao chép sẵn. Hãy mở Zalo kicashop và dán gửi để shop xác nhận giao mát lạnh ngay nhé.
+        </p>
+        <pre class="order-preview" id="successOrderText"></pre>
+        <div class="success-actions">
+          <a href="https://zalo.me/0818616361" target="_blank" rel="noopener" class="btn btn-primary btn-full" id="successZaloBtn">
+            Mở Zalo gửi đơn ngay
+          </a>
+          <button type="button" class="btn btn-ghost btn-full" id="copyOrderAgainBtn">
+            Sao chép lại nội dung đơn
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
